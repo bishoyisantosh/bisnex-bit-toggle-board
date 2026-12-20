@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');const decimal=bits=>bits.reduce((s,b,i)=>s+b*2**(7-i),0);assert.equal(decimal([1,0,0,0,0,0,0,1]),129);assert.equal(decimal(Array(8).fill(1)),255);assert.equal(decimal(Array(8).fill(0)),0);console.log('Tests passed');
